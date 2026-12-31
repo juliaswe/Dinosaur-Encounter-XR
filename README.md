@@ -11,4 +11,4 @@ Mixed reality (MR) and virtual reality (VR) dinosaur companion prototype built i
 Commercial 3D models, animations, and materials (such as `FerociousIndustries` PBR dinosaur packages) are **not** included in this public repository. Full scenes and project backups are kept in private repositories.
 
 ## Status
-Active prototype/alpha. Provided strictly for educational use only; no portfolio, commercial, or redistribution use permitted without written permission (`LICENSE`).
+Active prototype/alpha. Provided worldwide strictly for educational use only; no portfolio, commercial, or redistribution use permitted without written permission (`LICENSE`).
